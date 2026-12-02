@@ -16,6 +16,36 @@ Directory MCP (Streamable HTTP, no API key): `https://tools.fmf-x402.workers.dev
 
 Logo (400×400): [logo-400.png](logo-400.png)
 
+## Official npm client (4 routes)
+
+`fmf-x402` is the official FMF Tools npm client and local MCP server. It covers only these four paid routes: text embeddings (`mpp-ai/embeddings`, $0.001), DNS lookup (`mpp-tools/dns-lookup`, $0.001), order-export reconcile (`order-export-reconciler/reconcile-tabular`, $0.001), and HTTP response headers (`mpp-tools/http-headers`, $0.001). It does not ship a key; set `FMF_PRIVATE_KEY` in the environment.
+
+Install:
+
+```bash
+npm i fmf-x402
+# local MCP server:
+npx -y fmf-x402-mcp
+```
+
+Cursor / Claude Desktop:
+
+```json
+{
+  "mcpServers": {
+    "fmf-x402": {
+      "command": "npx",
+      "args": ["-y", "fmf-x402-mcp"],
+      "env": { "FMF_PRIVATE_KEY": "0xyourkey" }
+    }
+  }
+}
+```
+
+The first real call on a read/check route is free: one per network (IPv4 or IPv6 /64), for life; a failed call doesn't use it; ask with header `X-FMF-Trial: 1` or `?fmf_trial=1`; automatic over MCP; `trial:false` skips; `?test=1` is a labelled sample.
+
+Package: https://www.npmjs.com/package/fmf-x402 · Funding: https://tools.fmf-x402.workers.dev/funds?ref=github-fmf-tools · Directory: https://tools.fmf-x402.workers.dev/?ref=github-fmf-tools
+
 ## Official MCP Registry
 
 These remote servers are published on the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.GeminiGeorge22) under `io.github.GeminiGeorge22`. Each product also appears in the [FMF Tools Directory](https://tools.fmf-x402.workers.dev/?ref=github).
@@ -23,6 +53,7 @@ These remote servers are published on the [Official MCP Registry](https://regist
 | Registry name | Latest | MCP URL |
 |---|---|---|
 | [fmf-tools-directory](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.GeminiGeorge22/fmf-tools-directory) | 0.4.0 | https://tools.fmf-x402.workers.dev/mcp |
+| [fmf-x402](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.GeminiGeorge22/fmf-x402) | 0.1.1 | `npx -y fmf-x402-mcp` (npm package; 4 routes) |
 | [fmf-tools](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.GeminiGeorge22/fmf-tools) | 1.1.1 | https://mpp-tools.fmf-x402.workers.dev/mcp |
 | [fmf-ai](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.GeminiGeorge22/fmf-ai) | 1.1.1 | https://mpp-ai.fmf-x402.workers.dev/mcp |
 | [fmf-agent-data](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.GeminiGeorge22/fmf-agent-data) | 1.0.1 | https://mpp-agent-data.fmf-x402.workers.dev/mcp |
