@@ -1,6 +1,6 @@
 # FMF Tools
 
-FMF Tools is a catalog of remote MCP servers and pay-per-call APIs for agents, plus first-party pay-per-call checks.
+Pay-per-call MCP server and API directory for agents. First-party routes cover web scraping, weather, geocode, DNS lookup, WHOIS, JSON schema validation, PDF to text, embeddings, translate, FX rates, UUID, and link checks. The FMF Tools Directory is a daily-retested catalog of MCP servers and paid APIs.
 
 [FMF Tools Directory](https://tools.fmf-x402.workers.dev/?ref=github) (retested daily) · [llms.txt](https://tools.fmf-x402.workers.dev/llms.txt) · [MCP install](https://tools.fmf-x402.workers.dev/mcp-install) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.GeminiGeorge22/fmf-tools-directory) · [Glama connector](https://glama.ai/mcp/connectors/io.github.GeminiGeorge22/fmf-tools-directory)
 
