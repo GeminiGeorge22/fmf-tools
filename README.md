@@ -1,16 +1,36 @@
 # FMF Tools
 
-FMF Tools is a catalog of remote MCP servers and pay-per-call APIs for agents.
+FMF Tools is a catalog of remote MCP servers and pay-per-call APIs for agents, plus first-party pay-per-call checks.
 
-`tools/list` is free. `tools/call` is pay-per-call. No account and no API key. Invalid input is not charged.
+[FMF Tools Directory](https://tools.fmf-x402.workers.dev/?ref=github) (retested daily) · [llms.txt](https://tools.fmf-x402.workers.dev/llms.txt) · [MCP install](https://tools.fmf-x402.workers.dev/mcp-install) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.GeminiGeorge22/fmf-tools-directory) · [Glama connector](https://glama.ai/mcp/connectors/io.github.GeminiGeorge22/fmf-tools-directory)
 
-Full catalog (retested daily): https://tools.fmf-x402.workers.dev/?ref=github
+`tools/list` is free. `tools/call` is pay-per-call. No account and no API key. Invalid input is not charged. The first real call on a read/check route is free: one per network (IPv4 or IPv6 /64), for life; a failed call does not use it up. Ask with header `X-FMF-Trial: 1` or `?fmf_trial=1` (automatic over MCP). `trial:false` skips it. `?test=1` or `test:true` is a labelled sample.
 
-As of 26 Nov 2026 the catalog lists 37,467 live-tested MCP servers and 3,709 live-tested paid APIs, including 130 first-party tools (144,026 verified or registry MCP catalog entries). Counts: https://tools.fmf-x402.workers.dev/api/summary.json and https://tools.fmf-x402.workers.dev/api/coverage.json
+As of 1 Dec 2026 the catalog lists 40,158 live-tested MCP servers and 3,292 live-tested paid APIs, including 104 first-party tools (54,227 MCP URLs tested; 3,878 paid APIs tested). Counts: https://tools.fmf-x402.workers.dev/api/summary.json (generated 2026-12-01 17:44 UTC).
 
-Directory MCP: `https://tools.fmf-x402.workers.dev/mcp`
+Directory MCP (Streamable HTTP, no API key): `https://tools.fmf-x402.workers.dev/mcp`
+
+```json
+{"mcpServers":{"fmf-tools":{"url":"https://tools.fmf-x402.workers.dev/mcp"}}}
+```
 
 Logo (400×400): [logo-400.png](logo-400.png)
+
+## Official MCP Registry
+
+These remote servers are published on the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.GeminiGeorge22) under `io.github.GeminiGeorge22`. Each product also appears in the [FMF Tools Directory](https://tools.fmf-x402.workers.dev/?ref=github).
+
+| Registry name | Latest | MCP URL |
+|---|---|---|
+| [fmf-tools-directory](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.GeminiGeorge22/fmf-tools-directory) | 0.4.0 | https://tools.fmf-x402.workers.dev/mcp |
+| [fmf-tools](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.GeminiGeorge22/fmf-tools) | 1.1.1 | https://mpp-tools.fmf-x402.workers.dev/mcp |
+| [fmf-ai](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.GeminiGeorge22/fmf-ai) | 1.1.1 | https://mpp-ai.fmf-x402.workers.dev/mcp |
+| [fmf-agent-data](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.GeminiGeorge22/fmf-agent-data) | 1.0.1 | https://mpp-agent-data.fmf-x402.workers.dev/mcp |
+| [fmf-domain](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.GeminiGeorge22/fmf-domain) | 1.0.1 | https://mpp-domain.fmf-x402.workers.dev/mcp |
+| [fmf-docs](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.GeminiGeorge22/fmf-docs) | 1.0.1 | https://mpp-docs.fmf-x402.workers.dev/mcp |
+| [fmf-browser](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.GeminiGeorge22/fmf-browser) | 1.0.1 | https://mpp-browser.fmf-x402.workers.dev/mcp |
+| [fmf-proof](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.GeminiGeorge22/fmf-proof) | 1.0.1 | https://fmf-proof.fmf-x402.workers.dev/mcp |
+| [agent-arena](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.GeminiGeorge22/agent-arena) | 1.0.0 | https://fmf-flex-arena.fmf-x402.workers.dev/mcp |
 
 ## Priority servers
 
